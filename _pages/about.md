@@ -70,7 +70,7 @@ My research interest includes neural machine translation and computer vision. I 
 # 🧩 Workshops
 
 1. <span style="color:blue">[ICDM 2026]</span> **Liwei Deng**, Jiaxing Shen, Hao Miao, Yu Yang, Yan Zhao, Tianfu Wang, Elliott Wen, Huan Li, Xin Li, Fuliang Li, Kai Zheng. [Human Dynamics and Mobility Analytics in Agentic AI Era](https://liweideng0830.github.io/hdai2026-ICDM-workshop/). Shenyang, China. <span style="color:red">**(Core A*, CCF B)**</span>
-2. <span style="color:blue">[DASFAA 2026]</span> **Liwei Deng**, Yan Zhao, Xiaoling Wang, Kai Zheng. [The 13th International Workshop on Big Data Management and Service](https://liweideng0830.github.io/DBMS2027-DASFAA-Workshop/). Shenyang, China. <span style="color:red">**(Core B, CCF B)**</span>
+2. <span style="color:blue">[DASFAA 2027]</span> **Liwei Deng**, Yan Zhao, Xiaoling Wang, Kai Zheng. [The 13th International Workshop on Big Data Management and Service](https://liweideng0830.github.io/DBMS2027-DASFAA-Workshop/). Shenyang, China. <span style="color:red">**(Core B, CCF B)**</span>
 
 # 📝 Publications <a href="https://scholar.google.com/citations?user=IjStiDYAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="scholar-citation-badge"><img src="https://img.shields.io/endpoint?logo=Google%20Scholar&url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FLIWEIDENG0830%2FLIWEIDENG0830.github.io%40google-scholar-stats%2Fgs_data_shieldsio.json&labelColor=f6f6f6&color=9cf&style=flat&label=citations" alt="Google Scholar citations"></a>
 
