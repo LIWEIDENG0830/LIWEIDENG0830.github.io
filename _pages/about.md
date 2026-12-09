@@ -190,6 +190,7 @@ https://arxiv.org/abs/2410.22999)\] \[[code](https://github.com/GeminiLight/cona
 # ⏳ Professional Services
 
 #### PC Member and Reviewer
+- 2028: PVLDB
 - 2027: ICDE, KDD, WWW, DASFAA
 - 2026: KDD, SIGSPATIAL, ICDM, IJCAI, WSDM, CIKM, PAKDD
 - 2025: KDD, IJCAI, CIKM, BigData
