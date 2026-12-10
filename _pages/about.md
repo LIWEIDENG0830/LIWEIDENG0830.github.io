@@ -41,6 +41,7 @@ My research interest includes neural machine translation and computer vision. I 
 
 # 🔥 News
 - *2026.12*: &nbsp;🎉🎉 One paper is accepted by TMC.
+- *2026.11*: &nbsp;🎉🎉 Our workshop proposal is accepted by DASFAA. We will organize [The 13th International Workshop on Big Data Management and Service](https://liweideng0830.github.io/DBMS2027-DASFAA-Workshop/) at DASFAA 2027, Shenyang, China.
 - *2026.09*: &nbsp;🎉🎉 Two papers on trajectory dataset condensation and dynamic ANN search are accepted by ICDE 2027.
 - *2026.08*: &nbsp;🎉🎉 One paper is accepted by CIKM 2026.
 - *2026.08*: &nbsp;🎉🎉 One paper is accepted by PVLDB 2026.
